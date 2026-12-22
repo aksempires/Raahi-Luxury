@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Raahi — premium journeys, refined comfort. Explore luxury cars, city rides, airport transfers and outstation travel.">
+  <title>Raahi | Premium Journeys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>RAAHI</span> — Every journey, a little more extraordinary.</div>
+  <header class="site-header">
+    <a class="brand" href="#home"><img src="assets/raahi-logo.png" alt="Raahi logo"><span>RAAHI<small>PREMIUM JOURNEYS</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle">☰</button>
+    <nav id="mainNav"><a href="#services">Services</a><a href="#fleet">Our Fleet</a><a href="#about">Our Story</a><a href="#contact">Contact</a><a class="nav-cta" href="#booking">Book a Ride <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><i></i> THE ART OF TRAVEL</div>
+        <h1>Arrive with<br><em>an impression.</em></h1>
+        <p id="heroText">Exceptional cars. Thoughtful service. Journeys designed around you.</p>
+        <div class="hero-actions"><a href="#booking" class="button gold">Plan your journey <span>↗</span></a><a href="#fleet" class="text-link">Explore our fleet <span>→</span></a></div>
+        <div class="hero-note"><span class="line"></span> COMFORT IN EVERY MILE</div>
+      </div>
+      <div class="hero-bottom"><span>01 / PREMIUM MOBILITY</span><span>DESIGNED FOR THE JOURNEY</span></div>
+    </section>
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">A DIFFERENT WAY TO TRAVEL</div>
+      <div class="intro-grid"><h2>More than a ride.<br><em>A feeling.</em></h2><div><p id="aboutText">At Raahi, every detail matters. From the car that arrives to the care behind the wheel, we make every journey feel effortless, personal and memorable.</p><a href="#contact" class="text-link dark">Discover Raahi <span>→</span></a></div></div>
+      <div class="stats"><div><strong>01</strong><span>PERSONAL SERVICE</span></div><div><strong>∞</strong><span>ROUTES & POSSIBILITIES</span></div><div><strong>100%</strong><span>FOCUS ON YOU</span></div></div>
+    </section>
+    <section class="services section-wrap" id="services">
+      <div class="section-heading"><div><div class="section-kicker">MADE FOR YOUR MOMENT</div><h2>Journeys, <em>your way.</em></h2></div><p>Wherever you're headed, we'll help you get there beautifully.</p></div>
+      <div class="service-grid" id="serviceGrid"></div>
+    </section>
+    <section class="fleet section-wrap" id="fleet">
+      <div class="section-heading"><div><div class="section-kicker">THE RAAHI COLLECTION</div><h2>Choose your <em>comfort.</em></h2></div><p>Thoughtfully selected vehicles for every kind of journey.</p></div>
+      <div class="fleet-grid" id="fleetGrid"></div>
+    </section>
+    <section class="quote-band"><div class="quote-mark">“</div><p>Your journey should feel as special<br>as the place you're going.</p><span>THE RAAHI PROMISE</span></section>
+    <section class="booking section-wrap" id="booking">
+      <div class="booking-copy"><div class="section-kicker">LET'S GET YOU THERE</div><h2>Make your next<br><em>move memorable.</em></h2><p>Tell us a little about your trip. Our team will help you find the right ride.</p><div class="booking-detail"><span>✦</span> Personal assistance, from booking to arrival.</div></div>
+      <form id="bookingForm" class="booking-form">
+        <label>Your name<input name="name" placeholder="Full name" required></label>
+        <label>Phone / WhatsApp<input name="phone" placeholder="+91 00000 00000" required></label>
+        <label>Journey type<select name="journey"><option>City ride</option><option>Airport transfer</option><option>Outstation</option><option>Wedding / Event</option><option>Corporate travel</option></select></label>
+        <label>Pickup & destination<input name="route" placeholder="Where would you like to go?" required></label>
+        <label>Travel date<input name="date" type="date"></label>
+        <button class="button gold full" type="submit">Request a booking <span>↗</span></button>
+        <small>Submitting opens WhatsApp with your trip details.</small>
+      </form>
+    </section>
+    <section class="contact-strip" id="contact"><div><div class="section-kicker">READY WHEN YOU ARE</div><h2>Let's take the <em>scenic route.</em></h2></div><a class="button outline" id="contactWhatsApp" href="#">Talk to Raahi on WhatsApp ↗</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><img src="assets/raahi-logo.png" alt=""><span>RAAHI<small>PREMIUM JOURNEYS</small></span></a><p>Every journey, a little more extraordinary.</p><span>© <span id="year"></span> RAAHI. ALL RIGHTS RESERVED.</span></footer>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
